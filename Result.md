@@ -1,4 +1,4 @@
-| \ | Blaumeisen | Kampfeisen |
+|  | Blaumeisen | Kampfeisen |
 | :---  | :---  | :--- |
 | **Blaumeisen** | X | 1-4 |
 | **Kampfeisen** | 4-1 | X |
