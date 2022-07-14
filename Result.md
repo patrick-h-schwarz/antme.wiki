@@ -1,5 +1,5 @@
 |  | Blaumeisen | Kampfeisen |
 | :---  | :---:  | :---: |
-| **Blaumeisen** | X | 3-2 |
-| **Kampfeisen** | 2-3 | X |
-| Wins | 2/5 | 3/5 |
+| **Blaumeisen** | X | 0-5 |
+| **Kampfeisen** | 5-0 | X |
+| Wins | 5/5 | 0/5 |
