@@ -1,13 +1,13 @@
 |  | Blaumeisen | Kampfeisen |
 | :---  | :---:  | :---: |
-| **Blaumeisen** | X | 0-5 |
-| **Kampfeisen** | 5-0 | X |
-| Wins | 5/5 | 0/5 |
-| Avarage Points | 1792 | 701 |
+| **Blaumeisen** | X | 2-3 |
+| **Kampfeisen** | 3-2 | X |
+| Wins | 3/5 | 2/5 |
+| Avarage Points | 963 | 825 |
 | Avarage KilledBugs | 0 | 0 |
-| Avarage KilledEnemies | 0 | 140.2 |
-| Avarage StarvedAnts | 14 | 191.8 |
-| Avarage BeatenAnts | 140.2 | 0 |
-| Avarage CollectedFood | 2493 | 0 |
-| Avarage CollectedFruits | 8.2 | 0 |
-| Avarage EatenAnts | 68.2 | 50.6 |
+| Avarage KilledEnemies | 0 | 165 |
+| Avarage StarvedAnts | 8.2 | 189.8 |
+| Avarage BeatenAnts | 165 | 0 |
+| Avarage CollectedFood | 1788 | 0 |
+| Avarage CollectedFruits | 6 | 0 |
+| Avarage EatenAnts | 62.4 | 48.8 |
